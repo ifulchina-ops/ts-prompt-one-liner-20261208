@@ -1,3 +1,4 @@
+// One-Shot TypeScript Prompt Formula entry: writes the formula line to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line: string =
